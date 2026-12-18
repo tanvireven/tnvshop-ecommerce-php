@@ -1,0 +1,11 @@
+# Never commit real production credentials
+config/env.php
+
+# Keep uploads folder structure, ignore user-uploaded test images
+uploads/products/*
+!uploads/products/.gitkeep
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
