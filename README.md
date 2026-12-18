@@ -38,6 +38,25 @@ A complete, responsive, and security-focused E-Commerce web application built wi
 - **Database:** MySQL (InnoDB) via PDO
 - **Local Server:** Apache & MySQL (XAMPP)
 
+##Screenshots
+
+<img width="1469" height="950" alt="Screenshot 2026-12-18 210711" src="https://github.com/user-attachments/assets/344ce321-0437-43b0-9e8e-36299a3c911e" />
+
+<img width="1452" height="936" alt="Screenshot 2026-12-18 210126" src="https://github.com/user-attachments/assets/32a24f38-4d7b-4541-a4d5-17b86e93b3e0" />
+
+<img width="1444" height="943" alt="Screenshot 2026-12-18 210151" src="https://github.com/user-attachments/assets/332a7eeb-0374-4b34-a8eb-a5b4ae2b2479" />
+
+<img width="1395" height="943" alt="Screenshot 2026-12-18 210212" src="https://github.com/user-attachments/assets/3f598ef2-7bab-4cb6-8b3d-927f08ef53be" />
+
+<img width="1394" height="954" alt="Screenshot 2026-12-18 210252" src="https://github.com/user-attachments/assets/edd9dd66-7d26-49d1-a730-f2ae804530d0" />
+
+<img width="1101" height="922" alt="Screenshot 2026-12-18 210313" src="https://github.com/user-attachments/assets/ffb1096c-3fc1-438e-b599-42f738aed370" />
+
+
+
+
+
+
 ---
 
 ## Folder Structure
