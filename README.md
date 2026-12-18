@@ -38,7 +38,7 @@ A complete, responsive, and security-focused E-Commerce web application built wi
 - **Database:** MySQL (InnoDB) via PDO
 - **Local Server:** Apache & MySQL (XAMPP)
 
-### Screenshots
+## Screenshots
 
 <img width="1469" height="950" alt="Screenshot 2026-12-18 210711" src="https://github.com/user-attachments/assets/344ce321-0437-43b0-9e8e-36299a3c911e" />
 
