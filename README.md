@@ -19,6 +19,8 @@ A complete, responsive, and security-focused E-Commerce web application built wi
 - **Category Management:** Full CRUD with foreign-key protection against deleting categories with assigned products.
 - **Order Management:** Status filtering and updates (`Pending`, `Processing`, `Shipped`, `Delivered`, `Cancelled`) with automatic inventory restoration when orders are cancelled.
 - **Customer Management:** Customer directory with order counts, total spending, and account activation/deactivation.
+<img width="1437" height="554" alt="Screenshot 2026-12-18 211205" src="https://github.com/user-attachments/assets/eae32a7e-a6fc-466d-a97b-7ba8c1d95d9c" />
+
 
 ---
 
