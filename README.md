@@ -2,6 +2,8 @@
 
 A complete, responsive, and security-focused E-Commerce web application built with **Core PHP (PDO)**, **MySQL (InnoDB)**, **Bootstrap 5**, and **Vanilla JavaScript**—without external PHP frameworks.
 
+### Live Link: https://tnvshop.rf.gd
+
 ---
 
 ## Key Features
